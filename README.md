@@ -1,3 +1,7 @@
+> **⚠️ 已归档（2026-12）** — 上游 NapCat 删库，OneBot 11 协议层断裂，项目不再维护。
+> 替代方案评估见 [#401](https://github.com/ID-VerNe/IdleJot/issues/401)（三个候选源码级对比）。
+> 代码仅供学习参考，不保证可运行。
+
 # 闲笔 (IdleJot)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
